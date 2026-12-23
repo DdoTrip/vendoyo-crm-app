@@ -65,4 +65,4 @@ Desarrollé el **frontend** de la app y de la web, [vendoyo.com](https://vendoyo
 
 Es una muestra de mi trabajo para mi portafolio. El código pertenece a la empresa y se publica con su permiso, solo para consulta: no se puede copiar ni reutilizar. He quitado las claves, los datos reales y los recursos de marca, así que el proyecto se puede leer, pero no ejecutar tal cual. Los nombres y direcciones del código son inventados. Aquí está el código de la app; el de la web no se incluye.
 
-**Contacto:** [DdoTrip en GitHub](https://github.com/DdoTrip)
+**Contacto:** Sergio Carlos, en [LinkedIn](https://www.linkedin.com/in/sergio-carlos-dev)

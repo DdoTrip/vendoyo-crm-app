@@ -1,6 +1,6 @@
-# VendoYo CRM
+# VendoYo
 
-**La app con la que una inmobiliaria gestiona sus clientes y trámites desde el móvil.** Para iPhone y Android.
+**La app con la que una inmobiliaria gestiona sus clientes y trámites, y la web con la que consigue clientes nuevos.** App para iPhone y Android.
 
 <p align="center">
   <img src="capturas/acceso.jpg" width="160" alt="Inicio de sesión">
@@ -10,19 +10,33 @@
   <img src="capturas/historial.jpg" width="160" alt="Historial de actividad">
 </p>
 
-_Capturas con datos inventados._
+_Capturas de la app con datos inventados._
+
+**La web**
+
+<p align="center">
+  <a href="https://vendoyo.com"><img src="capturas/web-portada.jpg" width="410" alt="Portada de vendoyo.com"></a>
+  <a href="https://vendoyo.com"><img src="capturas/web-calculadora.jpg" width="410" alt="Calculadora de ahorro de vendoyo.com"></a>
+</p>
 
 ## Mi papel
 
-Desarrollé el **frontend**: las pantallas, el diseño y la conexión con el servidor. El servidor no forma parte de mi trabajo.
+Desarrollé el **frontend** de la app y de la web, [vendoyo.com](https://vendoyo.com). En la app hice las pantallas, el diseño y la conexión con el servidor. El servidor no forma parte de mi trabajo.
 
-## Qué puede hacer una persona
+## Qué puede hacer una persona en la app
 
 - **Clientes:** buscar, filtrar, crear, editar y eliminar.
 - **Trámites:** seguir cada operación por estado: pendiente, en proceso o completado.
 - **Reportes:** filtrar por cliente, estado y fechas, y exportar a CSV.
 - **Historial:** ver quién cambió qué, con el antes y el después.
 - **Perfil y ajustes:** foto, datos, contraseña y modo claro u oscuro.
+
+## Qué tiene la web
+
+- **Explica el servicio** y sus precios, y permite pedir información desde un formulario.
+- **Calculadora de ahorro:** mueves el valor de tu vivienda y ves al momento cuánto ahorras frente a una inmobiliaria con comisión.
+- **Aviso de cookies** para aceptar, rechazar o configurar las de analítica.
+- **Se adapta** al móvil y al ordenador.
 
 ## Retos y cómo los resolví
 
@@ -36,7 +50,8 @@ Desarrollé el **frontend**: las pantallas, el diseño y la conexión con el ser
 
 ## Tecnologías
 
-React Native, Expo, Expo Router, JavaScript, Formik y Yup para los formularios, ESLint y GitHub Actions.
+- **App:** React Native, Expo, Expo Router, JavaScript, Formik y Yup para los formularios, ESLint y GitHub Actions.
+- **Web:** HTML, CSS y JavaScript, sin frameworks.
 
 ## Por dónde empezar a leer
 
@@ -48,6 +63,6 @@ React Native, Expo, Expo Router, JavaScript, Formik y Yup para los formularios, 
 
 ## Sobre este repositorio
 
-Es una muestra de mi trabajo para mi portafolio. El código pertenece a la empresa y se publica con su permiso, solo para consulta: no se puede copiar ni reutilizar. He quitado las claves, los datos reales y los recursos de marca, así que el proyecto se puede leer, pero no ejecutar tal cual. Los nombres y direcciones del código son inventados.
+Es una muestra de mi trabajo para mi portafolio. El código pertenece a la empresa y se publica con su permiso, solo para consulta: no se puede copiar ni reutilizar. He quitado las claves, los datos reales y los recursos de marca, así que el proyecto se puede leer, pero no ejecutar tal cual. Los nombres y direcciones del código son inventados. Aquí está el código de la app; el de la web no se incluye.
 
 **Contacto:** [DdoTrip en GitHub](https://github.com/DdoTrip)
